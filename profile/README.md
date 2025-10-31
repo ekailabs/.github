@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="./assets/ekai-logo.svg" alt="Ekai Labs" width="400">
+</p>
+
+<p align="center">
   <a href="https://x.com/ekailabsxyz">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
   </a>
