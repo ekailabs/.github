@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/ekai-logo.svg" alt="Ekai Labs" width="400">
+  <img src="./assets/ekai-logo.svg" alt="Ekai Labs" width="200">
 </p>
 
 <p align="center">
